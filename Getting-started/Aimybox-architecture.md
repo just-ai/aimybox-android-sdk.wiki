@@ -1,17 +1,17 @@
-In [Aimybox basics](/Getting-started/Aimybox-basics.md) the main voice assistant's workflow was described. Here we provide a detailed technical description of how Aimybox core SDK is designed and how to implement this workflow for any other platform.
+In [Aimybox basics](../Aimybox-basics) the main voice assistant's workflow was described. Here we provide a detailed technical description of how Aimybox core SDK is designed and how to implement this workflow for any other platform.
 
 # Core SDK
-![](/Getting-started/aimybox-core-1_qnlyft.png)
+![](../aimybox-core-1_qnlyft.png)
 Here is a scheme of core components of Aimybox and it's dependencies.
 
 * **Aimybox**. The core component that glues all other components together, dispatches invocations between them and provides public top-level methods to control state machine of the voice assistant.
-* **SpeechToText**. An interface for speech recognition component. Uses microphone, recognises the user's speech and returns the recognised text. [Learn more](/Android-SDK/Speech-to-text-components.md)
+* **SpeechToText**. An interface for speech recognition component. Uses microphone, recognises the user's speech and returns the recognised text. [Learn more](../Speech-to-text-components)
 * **SpeechToTextComponent**. Holds an actual _SpeechToText_ implementation and manages it's lifecycle.
-* **TextToSpeech**. An interface for speech synthesis component. Uses audio output and generates the speech from some text or SSML markup. [Learn more](/Android-SDK/Text-to-speech-components.md)
+* **TextToSpeech**. An interface for speech synthesis component. Uses audio output and generates the speech from some text or SSML markup. [Learn more](../Text-to-speech-components)
 * **TextToSpeechComponent**. Holds an actual _TextToSpeech_ implementation and manages it's lifecycle. It also parses SSML tags from the input text if any, separating a single text on a chunks of smaller texts and audio tracks. As well it may play non-text speeches like audio tracks if an actual TextToSpeech component cannot process such speeches..
 * **VoiceTrigger**. An interface for hot word detector. Uses microphone and listens for some phrase continuously. As a rule works locally on device. Once the hot word is detected, Aimybox toggles the recognition process.
 * **VoiceTriggerComponent**. Holds an actual _VoiceTrigger_ implementation and manages it's lifecycle.
-* **DialogApi**. An interface for NLU engine component. It receives the text to process and returns the recognised user's intent with additional metadata. As a rule works remotely. [Learn more](/Android-SDK/Dialog-API-components.md).
+* **DialogApi**. An interface for NLU engine component. It receives the text to process and returns the recognised user's intent with additional metadata. As a rule works remotely. [Learn more](../Dialog-API-components).
 * **CustomSkill**. An interface for action component that performs some actions recognised in user's intent by _DialogApi_. There can be 0 or more custom skills that handle some of user's intents.
 * **Config**. A component that holds all actual implementations of SpeechToText, TextToSpeech, VoiceTrigger and DialogApi. As well as some additional parameters of Aimybox. This configuration could be updated in runtime.
 
@@ -23,7 +23,7 @@ Here is a [source code of Android Aimybox component](https://github.com/just-ai/
 
 ### Lifecycle
 Aimybox guarantees that all components work properly together excepting race conditions, dead locks and resource leaks. That is why a special lifecycle was introduced based on simple state machine. Here is a list of this lifecycle states.
-![](/Getting-started/aimybox-state-machine-1_uopnmp.png)
+![](../aimybox-state-machine-1_uopnmp.png)
 
 **STANDBY**
 Voice assistant is ready to work. SpeechToText and TextToSpeech components are inactive. DialogApi component doesn't process any request. If VoiceTrigger component was configured, it's active and detects a hot word holding the microphone.
@@ -46,7 +46,7 @@ This component is responsible for recognising the text from the user's speech in
 
 || This component holds a microphone. Thus SpeechToText and VoiceTrigger components cannot work simultaneously.
 
-Here is a [source code of Android SpeechToText component](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/speechtotext/SpeechToText.kt) and [some implementations](/Android-SDK/Speech-to-text-components.md).
+Here is a [source code of Android SpeechToText component](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/speechtotext/SpeechToText.kt) and [some implementations](../Speech-to-text-components).
 
 ### SpeechToText events
 
@@ -101,7 +101,7 @@ Here is a [source code of Android DialogApi component](https://github.com/just-a
 # CustomSkill
 Once a response from the NLU engine was received, a DialogApi component looks up for the local CustomSkill implementation that can handle this response and perform some actions. This enables a voice assistant to communicate with local services of the device as well as local networks.
 
-[Learn more about Android custom skills](/Android-SDK/Android-Custom-Skills.md).
+[Learn more about Android custom skills](../Android-Custom-Skills).
 
 || Note that only single CustomSkill can process a response from the DialogApi.
 || Note that CustomSkill receives an Aimybox reference as an argument and should manage it's state once all action have been performed by CustomSkill. As a rule a CustomSkill should call _standby_ method.

@@ -27,4 +27,4 @@ _There is a short list of all restrictions of the "global" voice assistants. Aim
 
 # How to start using Aimybox
 
-To start using Aimybox just jump to [Quick Start](/Getting-started/Quick-Start.md) article.
+To start using Aimybox just jump to [Quick Start](../Quick-Start) article.

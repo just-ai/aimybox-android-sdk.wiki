@@ -62,10 +62,10 @@ The response has the following JSON format
 
 Each reply has the type of the reply and additional fields with corresponding data.
 
-[Text reply](/HTTP-API/Text-reply.md)
-[Image reply](/HTTP-API/Image-reply.md)
-[Buttons type](/HTTP-API/Buttons-type.md)
-[Audio reply](/HTTP-API/Audio-reply.md)
+[Text reply](../Text-reply)
+[Image reply](../Image-reply)
+[Buttons type](../Buttons-type)
+[Audio reply](../Audio-reply)
 
 ###### Additional data
 
@@ -73,4 +73,4 @@ You can also include **data** field to the JSON body of the API request. This fi
 
 For example you can provide current device's coordinates (latitude and longitude). Thus your weather voice skill could obtain the forecast for this place.
 
-|| If you use [Aimylogic webhook](/Web-Console/Aimylogic-webhook.md) creating your custom skill, you can access this field through **$rawRequest.data** variable
+|| If you use [Aimylogic webhook](../Aimylogic-webhook) creating your custom skill, you can access this field through **$rawRequest.data** variable
