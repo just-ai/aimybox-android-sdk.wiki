@@ -1,16 +1,16 @@
-Dialog API component enables your voice assistant to recognise the user's speech intention, perform some useful actions and return the meaningful response back to the user that can be synthesised by [text to speech component](../Text-to-speech-components).
+Dialog API component enables your voice assistant to recognise the user's speech intention, perform some useful actions and return the meaningful response back to the user that can be synthesised by [[text to speech component|Text-to-speech-components]].
 
 # Built-in dialog API libraries
 
 Aimybox provides these ready to use NLU engine implementations:
 
-* [Aimybox API](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/api/aimybox/AimyboxDialogApi.kt) - processes each user's query through the [Aimybox console API](../Introduction-to-Aimybox-Web-console) or direct webhook that implements [Aimybox HTTP API](../HTTP-API-Overview) (for example [Aimylogic webhook](../Aimylogic-webhook))
+* [Aimybox API](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/api/aimybox/AimyboxDialogApi.kt) - processes each user's query through the [[Aimybox console API|Introduction-to-Aimybox-Web-console]] or direct webhook that implements [[Aimybox HTTP API|HTTP-API-Overview]] (for example [[Aimylogic webhook|Aimylogic-webhook]])
 
 * [Dialogflow](https://github.com/just-ai/aimybox-android-sdk/tree/master/dialogflow-api) - ready to use connector for [Google Dialogflow agent](https://dialogflow.com)
 
 * [Rasa AI](https://github.com/just-ai/aimybox-android-sdk/tree/master/rasa-api) - ready to use connector for [Rasa AI](https://rasa.ai)
 
-| Aimybox Web console service combines multiple voice skills driven by different NLU engines under the hood. [Learn more](../Introduction-to-Aimybox-Web-console)
+| Aimybox Web console service combines multiple voice skills driven by different NLU engines under the hood. [[Learn more|Introduction-to-Aimybox-Web-console]]
 
 # How to implement another NLU engine API
 

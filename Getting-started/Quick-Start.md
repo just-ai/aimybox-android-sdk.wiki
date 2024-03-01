@@ -1,15 +1,15 @@
 # What is Aimybox
 
 Aimybox is an open source voice assistant that can be embedded into any mobile application.
-It includes ready to use [Android SDK](../Core-Android-SDK), [iOS SDK](../iOS-SDK-overview), [HTTP API](../HTTP-API-Overview) and assistant UI components for both [Android](../Android-UI-components) and [iOS](https://github.com/just-ai/aimybox-ios-assistant).
+It includes ready to use [[Android SDK|Core-Android-SDK]], [[iOS SDK|iOS-SDK-overview]], [[HTTP API|HTTP-API-Overview]] and assistant UI components for both [[Android|Android-UI-components]] and [iOS](https://github.com/just-ai/aimybox-ios-assistant).
 
-Aimybox doesn't implement any speech-to-text, text-to-speech or NLU engines. Instead, it provides a ready to use connectors to many of third-party modules like [Android Speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/google-platform-speechkit), [Kaldi](https://github.com/just-ai/aimybox-android-sdk/tree/master/kaldi-speechkit), [Pocketsphinx](https://github.com/just-ai/aimybox-android-sdk/tree/master/pocketsphinx-speechkit), [Google Cloud Speehkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/google-cloud-speechkit), [Aimylogic](../Aimylogic-webhook), [Dialogflow](https://github.com/just-ai/aimybox-android-sdk/tree/master/dialogflow-api), [Rasa AI](https://github.com/just-ai/aimybox-android-sdk/tree/master/rasa-api) and [others](https://github.com/just-ai/aimybox-android-sdk). Aimybox implements a [comprehensive voice assistant architecture](../Aimybox-architecture) and glues all these components with each other in a proper way.
+Aimybox doesn't implement any speech-to-text, text-to-speech or NLU engines. Instead, it provides a ready to use connectors to many of third-party modules like [Android Speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/google-platform-speechkit), [Kaldi](https://github.com/just-ai/aimybox-android-sdk/tree/master/kaldi-speechkit), [Pocketsphinx](https://github.com/just-ai/aimybox-android-sdk/tree/master/pocketsphinx-speechkit), [Google Cloud Speehkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/google-cloud-speechkit), [[Aimylogic|Aimylogic-webhook]], [Dialogflow](https://github.com/just-ai/aimybox-android-sdk/tree/master/dialogflow-api), [Rasa AI](https://github.com/just-ai/aimybox-android-sdk/tree/master/rasa-api) and [others](https://github.com/just-ai/aimybox-android-sdk). Aimybox implements a [[comprehensive voice assistant architecture|Aimybox-architecture]] and glues all these components with each other in a proper way.
 
 Thus every developer could pick some appropriate components for speech-to-text, text-to-speech and NLU, assemble an Aimybox instance and embed voice capabilities into their application with minimal effort.
 
 ### 😼 Simple tutorial
 
-We recommend to start with our [simple tutorial](../Aimybox-Tutorial) to see how it's easy to build voice assistant using Aimybox and Aimylogic.
+We recommend to start with our [[simple tutorial|Aimybox-Tutorial]] to see how it's easy to build voice assistant using Aimybox and Aimylogic.
 
 # How to start using Aimybox
 
@@ -28,17 +28,17 @@ A new Android will be launched on your device and you can just tap on the microp
 
 ### 2. Create your own voice poject
 
-All you need to do next - is to select an appropriate [NLU engine](../Dialog-API-components) and create the voice skills using it. Please refer to the documentation of selected NLU to learn how to create a voice skill.
+All you need to do next - is to select an appropriate [[NLU engine|Dialog-API-components]] and create the voice skills using it. Please refer to the documentation of selected NLU to learn how to create a voice skill.
 
-To mix multiple voice skills in the single voice project you can use [Aimybox Web console](../Introduction-to-Aimybox-Web-console). It also contains a marketplace of ready to use voice skills, so it may be the easiest way to start using Aimybox.
+To mix multiple voice skills in the single voice project you can use [[Aimybox Web console|Introduction-to-Aimybox-Web-console]]. It also contains a marketplace of ready to use voice skills, so it may be the easiest way to start using Aimybox.
 
 ### 3. Connect voice project to the app
 
 Once you've created a voice project (using Aimybox Web console or directly on the favourite NLU engine) you have to connect it with your Aimybox powered application.
 
-|| If you don't use Aimybox Web console please refer to the selected [NLU engine](../Dialog-API-components) module manual to connect it to your app
+|| If you don't use Aimybox Web console please refer to the selected [[NLU engine|Dialog-API-components]] module manual to connect it to your app
 
-_For example, if you use [Aimybox Web console](../Introduction-to-Aimybox-Web-console), you have to create an Aimybox channel, copy your Aimybox project's API key and paste it into the Aimybox initialisation block
+_For example, if you use [[Aimybox Web console|Introduction-to-Aimybox-Web-console]], you have to create an Aimybox channel, copy your Aimybox project's API key and paste it into the Aimybox initialisation block
 
 ```
 val dialogApi = AimyboxDialogApi("API key goes here", unitId)
@@ -50,4 +50,4 @@ Start your application on the device. You will see how Aimybox SDK handles all j
 
 # Where to go next
 
-Learn more about how to use Aimybox in [Aimybox basics](../Aimybox-basics). If you would like to deep into the architecture to implement your own component, please [read this article](../Aimybox-architecture).
+Learn more about how to use Aimybox in [[Aimybox basics|Aimybox-basics]]. If you would like to deep into the architecture to implement your own component, please [[read this article|Aimybox-architecture]].

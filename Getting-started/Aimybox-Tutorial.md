@@ -1,6 +1,6 @@
 # About this tutorial
 
-In this tutorial you'll learn how to create a simple mobile voice assistant from scratch using [Aimybox Android SDK](../Android-SDK-overview) and [Aimylogic](../Aimylogic-webhook) chatbot builder.
+In this tutorial you'll learn how to create a simple mobile voice assistant from scratch using [[Aimybox Android SDK|Android-SDK-overview]] and [[Aimylogic|Aimylogic-webhook]] chatbot builder.
 
 ### Rrequirements
 
@@ -16,7 +16,7 @@ The complete code of this tutorial is available on [Github repository](https://g
 First of all we have to create our voice app scenario. In other words - the _main logic of the voice assistant_ that will be built on the next steps.
 Voice scenario includes some natural language driven dialogues that bring some value for the user.
 
-| Aimybox enables you to create such a scenario with [any tool](../Dialog-API-components) like Aimylogic, Dialogflow or Rasa. In this tutorial we'll use Aimylogic.
+| Aimybox enables you to create such a scenario with [[any tool|Dialog-API-components]] like Aimylogic, Dialogflow or Rasa. In this tutorial we'll use Aimylogic.
 
 ### Scenario
 
@@ -69,7 +69,7 @@ Goto the [Github repository](https://github.com/just-ai/aimybox-android-tutorial
 
 ### Customize styles
 
-[Aimybox SDK](../Android-SDK-overview) provides a ready to use [UI components](../Android-UI-components) for fast prototyping and building of a voice enabled applications. You don't have to use it mandatory but it's useful to increase the speed of the voice apps development.
+[[Aimybox SDK|Android-SDK-overview]] provides a ready to use [[UI components|Android-UI-components]] for fast prototyping and building of a voice enabled applications. You don't have to use it mandatory but it's useful to increase the speed of the voice apps development.
 
 Of course this built-in UI components could be customised with custom styles in _styles.xml_ file. Here you can change the colours of the microphone button, it's position, background of the assistant and much more options.
 
@@ -80,9 +80,9 @@ You can see how Aimybox handles all nested job dispatching your request to the s
 
 ### Exchange components
 
-Aimybox contains a ready to use components for [speech-to-text](../Speech-to-text-components), [text-to-speech](../Text-to-speech-components) and [dialog-api](../Dialog-API-components) engines, that can be used instead of standard Android's one. For example, you may wish to synthesise the text with some different voices or recognise speech through a different engine.
+Aimybox contains a ready to use components for [[speech-to-text|Speech-to-text-components]], [[text-to-speech|Text-to-speech-components]] and [[dialog-api|Dialog-API-components]] engines, that can be used instead of standard Android's one. For example, you may wish to synthesise the text with some different voices or recognise speech through a different engine.
 
 # Where to go next
 
 You've done it! Now it's clear for you how it's easy to build voice driven assistants with Aimybox and Aimylogic.
-For the next step it's great to dive into the [Aimybox SDK](../Android-SDK-overview) to learn more about how it works and how it can be embedded into any of your applications.
+For the next step it's great to dive into the [[Aimybox SDK|Android-SDK-overview]] to learn more about how it works and how it can be embedded into any of your applications.

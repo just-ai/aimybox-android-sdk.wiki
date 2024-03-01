@@ -40,7 +40,7 @@ Aimybox provides a collection of ready to use speech to text and text to speech 
 || You can also mix multiple speechkit libraries to use speech recognition technology from one vendor and text to speech from another one
 | You can also implement and use any other speech to text or text to speech technology library through [SpeechToText](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/speechtotext/SpeechToText.kt) and [TextToSpeech](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/texttospeech/TextToSpeech.kt) interfaces
 
-[Learn more about available speech to text components](../Speech-to-text-components)
+[[Learn more about available speech to text components|Speech-to-text-components]]
 
 # Wake word detector
 
@@ -50,7 +50,7 @@ One of the most popular way is to wake an assistant with special wake word like 
 
 || Please note that it's not mandatory to use wake word detector in your voice assistant
 
-[Learn more about available voice trigger components](../Voice-trigger-components)
+[[Learn more about available voice trigger components|Voice-trigger-components]]
 
 # Aimybox instance
 
@@ -80,7 +80,7 @@ The user can speak with some phrases that correspond to any enabled voice skills
 
 There is a collection of ready to use voice skills in [Aimybox console](https://app.aimybox.com) and you can easily create your own voice skills for your assistant. Just click on **Create custom skill** button.
 
-| Voice skills can perform some actions right on the device from where the user sent a voice command. To do this you have to add one or more [CustomSkill](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/core/CustomSkill.kt) implementations. [Learn more about custom skills](../Android-Custom-Skills)
+| Voice skills can perform some actions right on the device from where the user sent a voice command. To do this you have to add one or more [CustomSkill](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/core/CustomSkill.kt) implementations. [[Learn more about custom skills|Android-Custom-Skills]]
 
 ### Unit ID
 
@@ -94,7 +94,7 @@ The NLU/NLP service recognises the user's intent, performs some actions and retu
 
 Aimybox enables developers to connect their voice assistant to any NLU/NLP service, not only to the [Aimybox's one](https://app.aimybox.com). Thus you have to provide [DialogApi](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/api/DialogApi.kt) implementation during the `Aimybox` instantiation.
 
-[Learn more about Dialog API](../Dialog-API-components)
+[[Learn more about Dialog API|Dialog-API-components]]
 
 # More options and configuration update
 
@@ -116,4 +116,4 @@ You can re-configure `Aimybox` instance on the fly through `updateConfiguration(
 
 * **earcon** - a raw resource of special short sound that plays on speech recognition start (some speech to text implementations already have this one, thus this is _optional_)
 
-* **skills** - a set [CustomSkill](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/core/CustomSkill.kt) that process the NLU/NLP results right on the device. [Learn more about custom skills](../Android-Custom-Skills)
+* **skills** - a set [CustomSkill](https://github.com/just-ai/aimybox-android-sdk/blob/master/core/src/main/java/com/justai/aimybox/core/CustomSkill.kt) that process the NLU/NLP results right on the device. [[Learn more about custom skills|Android-Custom-Skills]]

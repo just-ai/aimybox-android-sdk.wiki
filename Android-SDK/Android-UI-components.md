@@ -18,7 +18,7 @@ The philosophy of Aimybox is going around the idea that _voice assistant can be 
 
 The voice assistant has some specific UX already known by the most of Android users (thanks to the global leaders like Google Assistant). And this UI/UX patterns should be represented in every voice assistant app to be accepted by users.
 
-That's why we've simplified the voice assistant embedding process as much as possible! You have just [instantiate an Aimybox service](../Core-Android-SDK) and add an [AimyboxAssistantFragment](https://github.com/just-ai/aimybox-android-assistant/blob/master/components/src/main/java/com/justai/aimybox/components/AimyboxAssistantFragment.kt) to your layout
+That's why we've simplified the voice assistant embedding process as much as possible! You have just [[instantiate an Aimybox service|Core-Android-SDK]] and add an [AimyboxAssistantFragment](https://github.com/just-ai/aimybox-android-assistant/blob/master/components/src/main/java/com/justai/aimybox/components/AimyboxAssistantFragment.kt) to your layout
 
 ```
 override fun onCreate(savedInstanceState: Bundle?) {
