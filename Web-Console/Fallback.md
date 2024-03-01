@@ -4,7 +4,7 @@ The fallback feature of [Aimybox console](https://app.aimybox.com) enables your 
 
 In your project in [Aimybox console](https://app.aimybox.com) click on the **Fallback** menu.
 
-![](/snimok-ekrana-2019-09-22-v-160_sua3hd.png)
+![](/Web-Console/snimok-ekrana-2019-09-22-v-160_sua3hd.png)
 
 Here you can add multiple phrases for the case if the user speaks something that doesn't correspond to any of enabled voice skills. Aimybox will pick one of these phrases randomly each time this case appears.
 

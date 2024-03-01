@@ -2,7 +2,7 @@ There are a lot of mobile voice assistants around today - like Google Assistant,
 
 But there are a lot of restrictions as well...
 
-###  Unique activation name
+### Unique activation name
 Every action in Google Assistant or Alexa must have a unique name that activates it's functionality. It's hard to find such a phrase because there are a lot of other actions that already took "your" name...
 
 ### Complicated administrative process
@@ -27,4 +27,4 @@ _There is a short list of all restrictions of the "global" voice assistants. Aim
 
 # How to start using Aimybox
 
-To start using Aimybox just jump to [Quick Start](/en/article/quick-start-s9rswy/) article.
+To start using Aimybox just jump to [Quick Start](/Getting-started/Quick-Start.md) article.

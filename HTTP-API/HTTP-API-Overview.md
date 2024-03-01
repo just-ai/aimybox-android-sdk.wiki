@@ -15,11 +15,11 @@ This resource processes the user's text or voice query through the particular pr
 This resource accepts POST requests with the following body template
 
 ```
-{ 
-  "query": "Hello world", 
-  "key": "vCfJsokYnKSkZJn4ymvWZwlZs93Wb", 
+{
+  "query": "Hello world",
+  "key": "vCfJsokYnKSkZJn4ymvWZwlZs93Wb",
   "unit": "1568651666267",
-  "data": {} 
+  "data": {}
 }
 ```
 
@@ -62,10 +62,10 @@ The response has the following JSON format
 
 Each reply has the type of the reply and additional fields with corresponding data.
 
-[Text reply](/en/article/text-reply-1da2kx7/)
-[Image reply](/en/article/image-reply-2mjcyj/)
-[Buttons type](/en/article/buttons-type-s4dtzy/)
-[Audio reply](/en/article/audio-reply-193a2u0/)
+[Text reply](/HTTP-API/Text-reply.md)
+[Image reply](/HTTP-API/Image-reply.md)
+[Buttons type](/HTTP-API/Buttons-type.md)
+[Audio reply](/HTTP-API/Audio-reply.md)
 
 ###### Additional data
 
@@ -73,4 +73,4 @@ You can also include **data** field to the JSON body of the API request. This fi
 
 For example you can provide current device's coordinates (latitude and longitude). Thus your weather voice skill could obtain the forecast for this place.
 
-|| If you use [Aimylogic webhook](/en/article/aimylogic-webhook-5quhb1/) creating your custom skill, you can access this field through **$rawRequest.data** variable
+|| If you use [Aimylogic webhook](/Web-Console/Aimylogic-webhook.md) creating your custom skill, you can access this field through **$rawRequest.data** variable

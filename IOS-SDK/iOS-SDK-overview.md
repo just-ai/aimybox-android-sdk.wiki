@@ -1,4 +1,4 @@
-![](/ezgif-2-8ebae9bdb2f6_1vvecd1.gif)
+![](/Android-SDK/ezgif-2-8ebae9bdb2f6_1vvecd1.gif)
 # Aimybox iOS SDK
 
 Aimybox provides [open source iOS SDK](https://github.com/just-ai/aimybox-ios-sdk) written in pure [Swif](https://swift.org/). This SDK contains all you need to create a voice assistant or embed it into your existing iOS project:
@@ -15,7 +15,7 @@ Aimybox provides [open source iOS SDK](https://github.com/just-ai/aimybox-ios-sd
 
 # How to start using it
 
-There are two parts of the SDK: Core iOS SDK]and UI components.
+There are two parts of the SDK: Core iOS SDK and UI components.
 
 ### Core SDK
 

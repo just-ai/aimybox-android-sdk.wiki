@@ -46,9 +46,9 @@ Here is a simple example of such custom skill that performs some logic on the de
 ```
 class MyCustomSkill: CustomSkill<AimyboxRequest, AimyboxResponse> {
 
-     var handleRequest = true 
+     var handleRequest = true
 
-    override fun canHandleRequest(request: AimyboxRequest)  = handleRequest
+    override fun canHandleRequest(request: AimyboxRequest) = handleRequest
 
     override fun canHandle(response: AimyboxResponse) = response.action == "my_action"
 
@@ -73,12 +73,12 @@ Then such a skill should be added to the Dialog API implementation (`AimyboxDial
 
 ```
 val dialogApi = AimyboxDialogApi(
-    AIMYBOX_API_KEY, unitId, 
+    AIMYBOX_API_KEY, unitId,
     customSkills = linkedSetOf(MyCustomSkill())
 )
 ```
 
-You can get access to a skill by its class name via `DialogApi`  method `getCustomSkill()`
+You can get access to a skill by its class name via `DialogApi` method `getCustomSkill()`
 
 ```
 val customSkill = aimybox.config.dialogApi.getCustomSkill("MyCustomSkill")

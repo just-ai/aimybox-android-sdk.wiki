@@ -6,7 +6,7 @@ In this case you don't have to create any skill's logic using any tools like Aim
 
 # How to use
 
-You have to define payload JSON that contains a reply or an array of replies in the format of [Aimybox HTTP API](/en/article/http-api-overview-1bpn7li/). For example
+You have to define payload JSON that contains a reply or an array of replies in the format of [Aimybox HTTP API](/HTTP-API/HTTP-API-Overview.md). For example
 
 ```
 {
@@ -32,6 +32,6 @@ If you need to send multiple replies you ca define JSON array
 
 # Supported reply types
 
-Please refer to the [HTTP API](/en/article/http-api-overview-1bpn7li/) to learn about supported reply types.
+Please refer to the [HTTP API](/HTTP-API/HTTP-API-Overview.md) to learn about supported reply types.
 
 || You can also use your own types if you have custom implementation of payload parsing using Android and iOS SDKs

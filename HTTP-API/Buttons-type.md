@@ -25,4 +25,3 @@ The tap on simple button with payload sends the payload field content instead of
 ### Link button
 
 Every link button contains _url_ field with direct URL to the external resource like a website. If user presses this button an assistant should open this URL in a web browser.
-

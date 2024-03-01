@@ -6,7 +6,7 @@ It can be used to create voice skills for your Aimybox powered project.
 
 # How to use Aimylogic
 
-* Just create a new Aimylogic bot and [enable Aimybox channel](https://help.aimylogic.com/docs/en/publication_channels/aimybox#how-to-connect-your-bot-to-a-device) in the settings. 
+* Just create a new Aimylogic bot and [enable Aimybox channel](https://help.cloud.just-ai.com/en/aimylogic/publication_channels/aimybox/#how-to-connect) in the settings.
 
 * Copy Aimybox webhook URL
 
