@@ -1,4 +1,4 @@
-![](../ezgif-2-8ebae9bdb2f6_1vvecd1.gif)
+[[/Android-SDK/ezgif-2-8ebae9bdb2f6_1vvecd1.gif]]
 # Aimybox Android SDK
 
 Aimybox provides [open source Android SDK](https://github.com/just-ai/aimybox-android-sdk) written in pure [Kotlin](https://kotlinlang.org/). This SDK contains all you need to create a voice assistant or embed it into your existing Android project:

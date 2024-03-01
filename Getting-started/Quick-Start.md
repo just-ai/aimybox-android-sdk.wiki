@@ -21,7 +21,7 @@ The easiest way to try Aimybox - is to **clone ready to use Android application*
 
 || You have to use some Android IDE to build your app like [Android Studio](https://developer.android.com/studio)
 
-![](../snimok-ekrana-2019-08-16-v-183_19whbgk.png)
+[[/Getting-started/snimok-ekrana-2019-08-16-v-183_19whbgk.png]]
 
 Then you have just connect any Android device to your PC via USB and click on green play button to build and deploy your voice assistant.
 A new Android will be launched on your device and you can just tap on the microphone button and say something to see how your assistant reacts.

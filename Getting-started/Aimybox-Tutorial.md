@@ -23,7 +23,7 @@ Voice scenario includes some natural language driven dialogues that bring some v
 The scenario of our voice assistant will welcome the user and ask them about their mood. A user can respond with phrases like _"I'm good"_ or _"I'm sad today"_.
 If assistant detects that the user's mood is not good, it suggests them a funny cat photo (who doesn't like cats, is it?). The next short video shows how it could look like.
 
-![](../ezgif-1-3d34e503f448_jcb20z.gif)
+[[/Getting-started/ezgif-1-3d34e503f448_jcb20z.gif]]
 
 ### Design scenario with Aimylogic
 

@@ -1,7 +1,7 @@
 In [[Aimybox basics|Aimybox-basics]] the main voice assistant's workflow was described. Here we provide a detailed technical description of how Aimybox core SDK is designed and how to implement this workflow for any other platform.
 
 # Core SDK
-![](../aimybox-core-1_qnlyft.png)
+[[/Getting-started/aimybox-core-1_qnlyft.png]]
 Here is a scheme of core components of Aimybox and it's dependencies.
 
 * **Aimybox**. The core component that glues all other components together, dispatches invocations between them and provides public top-level methods to control state machine of the voice assistant.
@@ -23,7 +23,7 @@ Here is a [source code of Android Aimybox component](https://github.com/just-ai/
 
 ### Lifecycle
 Aimybox guarantees that all components work properly together excepting race conditions, dead locks and resource leaks. That is why a special lifecycle was introduced based on simple state machine. Here is a list of this lifecycle states.
-![](../aimybox-state-machine-1_uopnmp.png)
+[[/Getting-started/aimybox-state-machine-1_uopnmp.png]]
 
 **STANDBY**
 Voice assistant is ready to work. SpeechToText and TextToSpeech components are inactive. DialogApi component doesn't process any request. If VoiceTrigger component was configured, it's active and detects a hot word holding the microphone.

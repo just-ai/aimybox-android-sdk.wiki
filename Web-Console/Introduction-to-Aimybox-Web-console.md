@@ -13,7 +13,7 @@ Aimybox project just combines different voice skills under the hood of your voic
 
 Just sign in to [Aimybox web console](https://app.aimybox.com) with your Github account and **create a new project** with one of supported language.
 
-![](../wcpdmrpmoj_16ocq86_5tbl4i.gif)
+[[/Web-Console/wcpdmrpmoj_16ocq86_5tbl4i.gif]]
 || Note that Aimybox console supports only a limited set of languages
 
 ### Skills marketplace
@@ -31,7 +31,7 @@ Learn more about creating a custom skills [[here|Custom-skills]].
 
 To evaluate your project right in your browser just click on **Try in action** button and type some test requests in the popup window.
 
-![](../ezgifcom-resize_9lb7lu.gif)
+[[/Web-Console/ezgifcom-resize_9lb7lu.gif]]
 
 # Launching project
 

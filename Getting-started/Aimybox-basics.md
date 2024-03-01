@@ -12,7 +12,7 @@ Aimybox is an open source voice assistant that can be embedded into any applicat
 
 # How it works
 
-![](../aimybox-scheme_191w70b.png)
+[[/Getting-started/aimybox-scheme_191w70b.png]]
 
 The common flow of any voice assistant application or device looks like this:
 
