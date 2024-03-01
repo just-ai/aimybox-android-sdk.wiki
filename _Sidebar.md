@@ -1,4 +1,4 @@
-* [Android SDK overview](./Android-SDK-overview)
+* [Home](./Home)
     * [Android Custom Skills](./Android-Custom-Skills)
     * [Android UI components](./Android-UI-components)
     * [Core Android SDK](./Core-Android-SDK)

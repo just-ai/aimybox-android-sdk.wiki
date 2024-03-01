@@ -4,9 +4,9 @@ Speech to text components enable a voice assistant to recognise user's speech an
 
 Aimybox provides built-in speech to text components available via library dependencies:
 
-* [Android speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/google-platform-speechkit) ${color}[#8c609e](**(supports offline mode)**)
-* [Kaldi speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/kaldi-speechkit) ${color}[#8c609e](**(supports offline mode)**)
-* [Pocketsphinx speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/pocketsphinx-speechkit) ${color}[#8c609e](**(supports offline mode)**)
+* [Android speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/google-platform-speechkit) **(supports offline mode)**
+* [Kaldi speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/kaldi-speechkit) **(supports offline mode)**
+* [Pocketsphinx speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/pocketsphinx-speechkit) **(supports offline mode)**
 * [Google Cloud speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/google-cloud-speechkit)
 * [Houndify speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/houndify-speechkit)
 * [Yandex Cloud speechkit](https://github.com/just-ai/aimybox-android-sdk/tree/master/yandex-speechkit)
